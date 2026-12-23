@@ -1,0 +1,7 @@
+# Saved Continuum evidence and built pages are private: never commit them.
+.continuum/
+review-input.json
+continuum-grades-*.json
+
+node_modules/
+.DS_Store
