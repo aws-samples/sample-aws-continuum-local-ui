@@ -11,7 +11,7 @@ The same page ships as part of the `continuum-fix` skill in the [`aws-continuum`
 
 ## Try the demo
 
-Open [`demo/review.html`](demo/review.html) in a browser. It was built from synthetic data: 12 made-up issues across every workflow state. It contains no customer data.
+Clone this repository, or download [`demo/review.html`](demo/review.html) with GitHub's **Download raw file** button, and open it in a browser. GitHub shows the file's source rather than the page. The demo was built from synthetic data: 12 made-up issues across every workflow state. It contains no customer data.
 
 ## Requirements
 
@@ -60,7 +60,7 @@ Open [`demo/review.html`](demo/review.html) in a browser. It was built from synt
 | `assets/vendor/` | `mermaid.min.js`, copied unchanged from the npm package `mermaid@13.0.0`, with its license and `mermaid.json`. `mermaid.json` records the tarball integrity and the file's SHA-256, and the build checks the hash before it runs the file. |
 | `scripts/build-review-page.mjs` | Builds the page from saved evidence. |
 | `scripts/record-grades.mjs` | Validates an export and records it in the review history. |
-| `scripts/test/` | Offline tests. Run them with `node --test scripts/test/`. |
+| `scripts/test/` | Offline tests. Run them with `node --test scripts/test/*.test.mjs`. |
 | `references/review-data.md` | Input files, `review-input.json`, and the export format. |
 | `demo/review.html` | A prebuilt page from synthetic data. |
 
